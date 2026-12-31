@@ -1,0 +1,12 @@
+{
+  "name": "tuananh511-tiktok",
+  "description": "Skill làm video TikTok kiểu podcast cho Claude",
+  "owner": { "name": "Hanakomon" },
+  "plugins": [
+    {
+      "name": "tiktok-podcast-kit",
+      "source": "./",
+      "description": "Viết kịch bản, prompt ElevenLabs, danh sách clip Pexels, rồi ghép thành video 9:16 dưới 1 phút."
+    }
+  ]
+}

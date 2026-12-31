@@ -1,0 +1,13 @@
+__pycache__/
+dist/
+ghep_work/
+/plan.txt
+/kit_*.html
+
+# Clip, nhạc, giọng đọc và video không thuộc về repo
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a

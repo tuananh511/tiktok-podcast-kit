@@ -1,0 +1,9 @@
+{
+  "name": "tiktok-podcast-kit",
+  "description": "Làm video TikTok 9:16 dưới 1 phút kiểu podcast: viết kịch bản và prompt giọng đọc, rồi ghép clip Pexels với nhạc nền.",
+  "author": { "name": "Hanakomon", "url": "https://github.com/tuananh511" },
+  "homepage": "https://github.com/tuananh511/tiktok-podcast-kit",
+  "repository": "https://github.com/tuananh511/tiktok-podcast-kit",
+  "license": "MIT",
+  "keywords": ["tiktok", "video", "podcast", "elevenlabs", "pexels", "vietnamese"]
+}
